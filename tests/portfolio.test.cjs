@@ -15,6 +15,8 @@ test('Persian document and direction, form labels and accessible controls', () =
     assert.ok(html.includes('id="' + id + '"'));
   }
   assert.match(html, /id="contact-status" role="status" aria-live="polite"/);
+  assert.match(html, /id="contact-submit"[^>]+disabled/);
+  assert.doesNotMatch(html, /\bname="(?:name|email|message)"/);
   assert.match(html, /id="dark-mode-toggle"[^>]+aria-pressed="false"/);
 });
 
@@ -46,7 +48,7 @@ test('rejects missing and malformed recipient, header injection', () => {
 function page({ stored = null, dark = false, recipient = '', storageFails = false } = {}) {
   const events = {};
   const elements = {};
-  for (const id of ['dark-mode-toggle','theme-label','contact-form','contact-status','contact-hint','name','email','message']) {
+  for (const id of ['dark-mode-toggle','theme-label','contact-form','contact-status','contact-hint','contact-submit','name','email','message']) {
     elements[id] = {dataset:{}, attrs:{}, textContent:'', value:'', hidden:false,
       setAttribute(key,value) { this.attrs[key] = value; },
       addEventListener(type, cb) { events[id + ':' + type] = cb; },
@@ -81,6 +83,7 @@ test('theme toggle updates state, survives blocked storage and ignores OS after 
 
 test('contact blocks unconfigured mail and opens draft only on valid input', () => {
   const p = page();
+  assert.equal(p.elements['contact-submit'].disabled, false);
   const submit = () => p.events['contact-form:submit']({preventDefault(){}});
   submit();
   assert.match(p.elements['contact-status'].textContent,/تکمیل/);
