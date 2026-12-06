@@ -7,7 +7,7 @@ function buildMailto(recipient, name, email, message) {
   const match = /^([a-z0-9.!#$%&'*+/=?^_`{|}~-]+)@([a-z0-9]+(?:[.-][a-z0-9]+)*\.[a-z]{2,63})$/i.exec(address);
   if (!match || address.length > 254 || match[1].length > 64 ||
       match[1].startsWith('.') || match[1].endsWith('.') || match[1].includes('..')) return null;
-  const subject = encodeURIComponent('پیام از وب‌سایت نمونه‌کار — ' + name);
+  const subject = encodeURIComponent('پیام از وب‌سایت نمونه‌کار — ' + String(name).replace(/[\r\n]/g, ' '));
   const body = encodeURIComponent(message + '\r\n\r\nنام: ' + name + '\r\nایمیل: ' + email);
   return 'mailto:' + encodeURIComponent(match[1]) + '@' + match[2] + '?subject=' + subject + '&body=' + body;
 }
