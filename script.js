@@ -61,6 +61,7 @@ function initPortfolio() {
     status.textContent = 'پیش‌نویس در برنامه ایمیل باز می‌شود؛ ارسال نهایی را آنجا انجام دهید.';
     window.location.href = href;
   });
+  document.getElementById('contact-submit').disabled = false;
 }
 if (typeof module !== 'undefined' && module.exports) module.exports = { buildMailto, resolveTheme };
 if (typeof document !== 'undefined') initPortfolio();
