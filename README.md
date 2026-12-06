@@ -1,89 +1,55 @@
-# 🎨 Dynamic Portfolio Creator
+# نشان | قالب نمونه‌کار شخصی فارسی
 
-[فارسی](#فارسی) · [English](#english)
+[نسخه انگلیسی در شاخه اصلی](https://github.com/AminAskariX/dynamic-portfolio-creator/tree/main) · [مجوز MIT](LICENSE)
 
-<a id="فارسی"></a>
-## 🇮🇷 فارسی
+یک قالب رایگان، سبک و راست‌چین برای دانشجویان، فریلنسرها، برنامه‌نویسان و طراحان فارسی‌زبان. بدون فریمورک، ثبت‌نام، سرور یا نصب بسته‌های npm.
 
-قالب سادهٔ نمونه‌کار شخصی با HTML، CSS و JavaScript برای معرفی، نمایش پروژه‌ها و بخش تماس.
+## امکانات
+- رابط فارسی، چیدمان RTL و مدیریت متن‌های ترکیبی فارسی/انگلیسی.
+- طراحی واکنش‌گرا، حالت روشن/تیره مطابق سیستم و امکان ذخیره ترجیح کاربر.
+- بخش معرفی، مهارت‌ها، نمونه‌کارها و ارتباط؛ متن‌های نمونه به‌وضوح مشخص شده‌اند.
+- کنترل صفحه با کیبورد، لینک پرش به محتوا، پیام وضعیت فرم و رعایت ترجیح کاهش حرکت.
+- فرم ارتباط بدون ارسال داده به سرور: پیش‌نویس ایمیل در برنامه ایمیل باز می‌شود.
+- استفاده از فونت‌های سیستم، بدون دانلود فونت یا کتابخانه خارجی.
 
-### 🚀 امکانات
+## شروع سریع
 
-- صفحهٔ تک‌صفحه‌ای با بخش‌های معرفی، درباره، پروژه‌ها و تماس.
-- تغییر حالت روشن و تیره با دکمهٔ صفحه.
-- فرم تماس با اعتبارسنجی فیلدها و باز کردن پیش‌نویس در برنامهٔ ایمیل کاربر.
+```bash
+git clone --branch fa-ir --single-branch https://github.com/AminAskariX/dynamic-portfolio-creator.git
+cd dynamic-portfolio-creator
+```
 
-### 🛠️ اجرا و سفارشی‌سازی
+فایل `index.html` را در مرورگر باز کنید. برای پیش‌نمایش با وب‌سرور محلی نیز می‌توانید از `python -m http.server 8000` استفاده کنید.
 
-1. مخزن را دریافت کنید: `git clone https://github.com/AminAskariX/dynamic-portfolio-creator.git`.
-2. فایل `index.html` را در مرورگر باز کنید.
-3. متن و پروژه‌ها را در `index.html`، ظاهر را در `styles.css` و رفتار را در `script.js` ویرایش کنید.
+## شخصی‌سازی و انتشار
 
-### ⚠️ محدودیت فعلی
+1. در `index.html` نام، توضیحات، مهارت‌ها، کارت پروژه‌ها، عنوان صفحه و توضیح متا را جایگزین کنید.
+2. مقدار `data-contact-email` فرم را با ایمیل معتبر خود پر کنید (قالب متداول ASCII، مانند `hello@example.org`).
+3. رنگ‌ها را در متغیرهای ابتدای `styles.css` تنظیم کنید.
+4. فایل‌ها را در یک هاست استاتیک یا پوشه عمومی هاست اشتراکی قرار دهید. برای GitHub Pages، در مخزن خودتان در Settings → Pages شاخه موردنظر و پوشه root را انتخاب کنید. این شاخه به‌خودی‌خود سایت منتشرشده ندارد.
 
-برای فعال‌سازی، ایمیل مقصد را در ویژگی `data-contact-email` فرمِ `index.html` قرار دهید. فرم پیش‌نویس ایمیل را باز می‌کند؛ ارسال نهایی بر عهدهٔ کاربر است. بدون ایمیل مقصد، خطای روشن نشان داده می‌شود. برای ارسال مستقیم از سایت به backend نیاز است.
+فرم پیام را خودکار ارسال نمی‌کند، ایمیل مقصد در HTML عمومی قابل مشاهده است و برای کاربر باید برنامه ایمیل تنظیم شده باشد. برای ارسال مستقیم به بک‌اند جداگانه نیاز است.
 
-### 💡 این پروژه به چه کار می‌آید؟
+## آزمون
 
-برای شروع یک صفحهٔ معرفی شخصی، ساخت نمونهٔ اولیهٔ پورتفولیو یا تمرین ویرایش رابط کاربری، فایل‌های کم‌تعداد این پروژه نقطهٔ شروع مناسبی‌اند. بازدیدکننده از بخش معرفی به پروژه‌ها می‌رسد و در انتها فرم تماس را می‌بیند. داده‌های نمایشی داخل HTML قرار دارند؛ برای افزودن پروژه‌های واقعی کافی است کارت‌های موجود را جایگزین کنید.
+با Node.js 20 یا جدیدتر:
 
-### 🧩 نقشهٔ پروژه
+```bash
+node --test tests/portfolio.test.cjs
+```
 
-| فایل | نقش |
-| --- | --- |
-| `index.html` | محتوا و ساختار صفحه |
-| `styles.css` | چیدمان، رنگ و حالت تیره |
-| `script.js` | تغییر پوسته و رفتار فرم |
+برای آزمون دستی مرورگر: عرض ۳۲۰، ۷۶۸ و ۱۴۴۰ پیکسل؛ حالت تیره و روشن، ناوبری با Tab، جهت متن ایمیل، پیام فرم بدون مقصد و باز شدن پیش‌نویس با ایمیل آزمایشی را بررسی کنید. تست خودکار منطق را می‌سنجد و جایگزین بررسی بصری یا صفحه‌خوان نیست.
 
-> 🔎 این قالب بدون مرحلهٔ build اجرا می‌شود؛ ایمیل مقصد باید پیش از انتشار تنظیم شود.
+## مشارکت
 
-### 👤 پدیدآورنده و حقوق نشر
+اگر مشکل یا پیشنهاد واقعی دارید، در Issues با توضیح، مرورگر و مراحل بازتولید ثبت کنید. برای توسعه، تغییرات را در شاخه جداگانه همراه با آزمون و Pull Request ارائه کنید.
 
-© م.امین عسکری (M. Amin Askari). [GitHub](https://github.com/AminAskariX) · [وب‌سایت](https://aminaskarix.ir)
+## حقوق نشر
 
-### 📜 مجوز
+طراحی و برنامه‌نویسی: م. امین عسکری | [AminAskariX.ir](https://aminaskarix.ir)
 
-این پروژه تحت مجوز MIT منتشر شده است؛ متن کامل در [LICENSE](LICENSE) آمده است.
+کد تحت مجوز MIT منتشر شده است. متن کامل در [LICENSE](LICENSE).
 
-<a id="english"></a>
-## 🇬🇧 English
+---
 
-A small personal portfolio template built with HTML, CSS, and JavaScript.
-
-### 🚀 Features
-
-- Single-page About, Projects, and Contact sections.
-- Light/dark toggle.
-- Browser-side validation and an email draft for the contact form.
-
-### 🛠️ Run and customize
-
-1. Clone: `git clone https://github.com/AminAskariX/dynamic-portfolio-creator.git`.
-2. Open `index.html` in a browser.
-3. Edit copy and sample projects in `index.html`, styles in `styles.css`, and interactions in `script.js`.
-
-### ⚠️ Current limitation
-
-Set the recipient in the form's `data-contact-email` attribute in `index.html`. The form opens a draft in the visitor's email app; the visitor must send it. An unset recipient shows an explicit error. Direct site-side delivery requires a backend.
-
-### 💡 Where it fits
-
-Use this small codebase to prototype a personal site, learn front-end customization, or replace the sample project cards with your own work. Visitors can move from the introduction to the portfolio items and then the contact area. The sample content lives directly in HTML, so the starting point stays easy to inspect.
-
-### 🧩 Repository map
-
-| File | Purpose |
-| --- | --- |
-| `index.html` | Page structure and copy |
-| `styles.css` | Layout, colors, and dark mode |
-| `script.js` | Theme toggle and form interaction |
-
-> 🔎 There is no build step. Configure the recipient before publishing it as a contact channel.
-
-### 👤 Author and copyright
-
-Copyright © M. Amin Askari (م.امین عسکری). [GitHub](https://github.com/AminAskariX) · [Website](https://aminaskarix.ir)
-
-### 📜 License
-
-This project is licensed under MIT. See [LICENSE](LICENSE) for the full terms.
+**English:** Persian-first, RTL, dependency-free portfolio template with responsive layout, light/dark theme, sample content and a mailto contact form. The original English template is available on [main](https://github.com/AminAskariX/dynamic-portfolio-creator/tree/main).
