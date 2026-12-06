@@ -67,3 +67,5 @@ form button { margin-block-start:.6rem; }
 .footer { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem 1.5rem; padding-block:1.4rem; border-block-start:1px solid var(--line); font-size:.75rem; color:var(--muted); }
 @media (max-width:720px) { .hero,.contact,.project-grid { grid-template-columns:1fr; } .hero-graphic { min-height:180px; aspect-ratio:1.7; } .nav-links { order:3; width:100%; gap:.75rem; } .navigation { gap:.5rem; } }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+button:disabled { opacity:.6; cursor:not-allowed; }
