@@ -1,63 +1,79 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dynamic Portfolio Creator</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="قالب آزاد و سبک نمونه‌کار شخصی فارسی برای معرفی تخصص، پروژه‌ها و راه‌های ارتباطی.">
+  <meta name="color-scheme" content="light dark">
+  <title>نمونه‌کار شخصی | پورتفولیو فارسی</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <nav>
-            <h1>My Portfolio</h1>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button id="dark-mode-toggle">Dark Mode</button>
-        </nav>
-    </header>
-
-    <section id="hero">
-        <h2>Welcome to My Portfolio</h2>
-        <p>Showcasing my skills, projects, and contact information in one place.</p>
-    </section>
-
-    <section id="about">
-        <h2>About Me</h2>
-        <p>I am a passionate developer who loves creating dynamic and responsive websites.</p>
-    </section>
-
-    <section id="projects">
-        <h2>Projects</h2>
-        <div class="project">
-            <h3>Project 1</h3>
-            <p>Description of Project 1</p>
+  <a class="skip-link" href="#main">پرش به محتوا</a>
+  <header class="site-header">
+    <nav class="wrap navigation" aria-label="منوی اصلی">
+      <a class="brand" href="#main">نشان<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">درباره من</a></li>
+        <li><a href="#projects">نمونه‌کارها</a></li>
+        <li><a href="#contact">ارتباط</a></li>
+      </ul>
+      <button id="dark-mode-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="حالت تیره">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg>
+        <span id="theme-label">حالت تیره</span>
+      </button>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> قالب نمونه‌کار شخصی</p>
+        <h1 id="hero-title">سلام، من <span>نام شما</span> هستم.</h1>
+        <p class="lead">اینجا فضای معرفی تخصص، تجربه و پروژه‌های من است. این متن نمونه را با معرفی کوتاه و واقعی خودتان جایگزین کنید.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">مشاهده نمونه‌کارها <span aria-hidden="true">←</span></a>
+          <a class="button secondary" href="#contact">ارتباط با من</a>
         </div>
-        <div class="project">
-            <h3>Project 2</h3>
-            <p>Description of Project 2</p>
-        </div>
+      </div>
+      <div class="hero-graphic" aria-hidden="true"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="graphic-mark">‹/›</span><span class="graphic-note">PORTFOLIO / FA</span></div>
     </section>
-
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <form id="contact-form" data-contact-email="">
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required>
-
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
-
-            <label for="message">Message:</label>
-            <textarea id="message" name="message" required></textarea>
-
-            <button type="submit">Compose email</button>
-            <p id="contact-status" role="status" aria-live="polite"></p>
-        </form>
+    <section id="about" class="section" aria-labelledby="about-title">
+      <p class="eyebrow">۰۱ / معرفی</p>
+      <h2 id="about-title">درباره من</h2>
+      <p class="section-copy">درباره مسیر حرفه‌ای، مهارت‌ها و علایقتان بنویسید. به‌جای عبارت‌های کلی، به نمونه‌ای از مسئله‌ای که حل کرده‌اید یا حوزه‌ای که در آن تخصص دارید اشاره کنید.</p>
+      <ul class="tags" aria-label="مهارت‌های نمونه"><li>طراحی رابط کاربری</li><li dir="ltr">HTML &amp; CSS</li><li dir="ltr">JavaScript</li></ul>
     </section>
-
-    <script src="script.js"></script>
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <p class="eyebrow">۰۲ / پروژه‌ها</p>
+      <h2 id="projects-title">نمونه‌کارهای منتخب</h2>
+      <p class="section-copy">دو کارت نمونه برای شروع؛ عنوان، توضیح و فناوری‌ها را با اطلاعات پروژه‌های واقعی جایگزین کنید.</p>
+      <div class="project-grid">
+        <article class="project">
+          <div class="project-art art-one" aria-hidden="true"><span>01</span><i></i></div>
+          <div class="project-body"><p class="eyebrow">پروژه نمونه</p><h3>وب‌سایت شخصی</h3><p>خلاصه‌ای از هدف پروژه، نقش شما و نتیجه‌ای که به دست آمده است.</p><ul class="tags"><li dir="ltr">HTML</li><li dir="ltr">CSS</li></ul></div>
+        </article>
+        <article class="project">
+          <div class="project-art art-two" aria-hidden="true"><span>02</span><i></i></div>
+          <div class="project-body"><p class="eyebrow">پروژه نمونه</p><h3>داشبورد مدیریت</h3><p>مسئله‌ای که پروژه حل می‌کند و قابلیت‌های اصلی آن را در چند جمله معرفی کنید.</p><ul class="tags"><li dir="ltr">JavaScript</li><li>طراحی واکنش‌گرا</li></ul></div>
+        </article>
+      </div>
+    </section>
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow">۰۳ / ارتباط</p><h2 id="contact-title">گفت‌وگو را شروع کنیم.</h2><p class="section-copy">فرم زیر پیش‌نویس ایمیل را در برنامه ایمیل شما باز می‌کند. ارسال نهایی با خود شماست.</p></div>
+      <form id="contact-form" data-contact-email="" aria-describedby="contact-hint">
+        <p id="contact-hint" class="hint">صاحب سایت باید ابتدا ایمیل مقصد را در فایل HTML تنظیم کند.</p>
+        <label for="name">نام و نام خانوادگی</label>
+        <input id="name" name="name" autocomplete="name" dir="auto" maxlength="100" required>
+        <label for="email">ایمیل شما</label>
+        <input type="email" id="email" name="email" autocomplete="email" inputmode="email" dir="ltr" maxlength="254" required>
+        <label for="message">پیام</label>
+        <textarea id="message" name="message" dir="auto" rows="5" maxlength="1500" required></textarea>
+        <button class="button primary" type="submit">ساخت پیش‌نویس ایمیل <span aria-hidden="true">←</span></button>
+        <p id="contact-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>قالب آزاد نمونه‌کار فارسی · MIT</span><a href="https://github.com/AminAskariX/dynamic-portfolio-creator">سورس پروژه</a><a href="https://aminaskarix.ir">طراحی و برنامه‌نویسی: م. امین عسکری | <bdi>AminAskariX.ir</bdi></a></footer>
 </body>
 </html>
